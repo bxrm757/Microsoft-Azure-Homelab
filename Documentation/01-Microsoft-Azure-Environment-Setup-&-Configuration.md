@@ -43,7 +43,7 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Examined available resource management options, including resource group creation, filtering, and administrative controls.
 - Established an understanding of how resource groups support centralized management of Azure resources.
 - Prepared the environment for the creation and configuration of resource groups in the next phase of the project.
-![Azure Resource Group](../
+![Azure Resource Group](../Screenshots/01-Azure-Resource-Group-Overview.png)
 ## Key Takeaways
 
 - Gained practical experience navigating the Microsoft Azure Portal and locating essential cloud administration services.

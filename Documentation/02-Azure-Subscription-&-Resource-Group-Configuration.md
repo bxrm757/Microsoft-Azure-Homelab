@@ -43,7 +43,7 @@ The purpose of this exercise is to develop practical experience with Azure resou
 - Reviewed the resource group overview to verify the configured subscription and deployment region.
 - Confirmed that the resource group was accessible through the Azure Portal.
 - Examined the resource management interface in preparation for future virtual machine, networking, and security resource deployments.
-![Resource Group Overview](../
+![Resource Group Overview](../Screenshots/02-Azure-Resource-Group-Overview.png)
 ## 3. Resource Group Administration & Tags
 
 - Accessed the **Tags** configuration section within the resource group.

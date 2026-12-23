@@ -35,7 +35,7 @@ The purpose of this exercise is to develop practical experience with Azure resou
 
 - Reviewed the configuration settings before creating the resource group.
 - Created the resource group to provide a centralized location for organizing future Azure cybersecurity lab resources.
-![Resource Group Configuration](../
+![Resource Group Configuration](../Screenshots/02-Azure-Resource-Group-Configuration.png)
 ## 2. Resource Group Deployment Verification
 
 - Navigated to the **Resource Groups** management interface following resource group creation.

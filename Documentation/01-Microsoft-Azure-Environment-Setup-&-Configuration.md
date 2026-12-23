@@ -25,7 +25,7 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Examined the subscription's cost monitoring dashboard to establish an initial understanding of Azure resource usage and expenditure.
 - Confirmed that the environment was accessible and ready for future cloud infrastructure deployments.
 ![Azure Homepage](../Screenshots/01-Microsoft-Azure-Homepage.png)
-![Azure Subscription](../
+![Azure Subscription](../Screenshots/01-Azure-Subscription-Overview.png)
 ## 2. Microsoft Entra ID Exploration
 
 - Navigated to **Microsoft Entra ID** through the Azure Portal.

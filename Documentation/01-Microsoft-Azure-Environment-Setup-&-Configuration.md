@@ -34,7 +34,7 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Reviewed available identity management features, including user accounts, groups, applications, and registered devices.
 - Explored the administrative interface to better understand how Microsoft Entra ID supports authentication, authorization, and centralized identity management.
 - Identified identity and access management capabilities that will be explored in future security-focused labs.
-![Azure Entra ID](../
+![Azure Entra ID](../Screenshots/01-Azure-Entra-ID-Overview.png)
 ## 3. Azure Resource Management Overview
 
 - Accessed the **Resource Groups** management interface through the Azure Portal.

@@ -59,7 +59,7 @@ The purpose of this exercise is to develop practical experience with Azure resou
 - Verified that the configured tags were associated with the resource group.
 - Examined how resource tagging supports infrastructure organization, administrative management, and cloud governance.
 - Established a standardized tagging structure that can be applied to future Azure resources.
-![Resource Group Tags](../
+![Resource Group Tags](../Screenshots/02-Azure-Resource-Group-Tags.png)
 ## 4. Azure Activity Log Analysis
 
 - Navigated to the **Activity Log** within the `RG-Security-Lab` resource group.

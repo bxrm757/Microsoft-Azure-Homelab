@@ -24,7 +24,8 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Reviewed subscription information, including subscription ownership, associated directory, and available service information.
 - Examined the subscription's cost monitoring dashboard to establish an initial understanding of Azure resource usage and expenditure.
 - Confirmed that the environment was accessible and ready for future cloud infrastructure deployments.
-
+![Azure Homepage](../Screenshots/01-Microsoft-Azure-Homepage.png)
+![Azure Subscription](../
 ## 2. Microsoft Entra ID Exploration
 
 - Navigated to **Microsoft Entra ID** through the Azure Portal.
@@ -33,7 +34,7 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Reviewed available identity management features, including user accounts, groups, applications, and registered devices.
 - Explored the administrative interface to better understand how Microsoft Entra ID supports authentication, authorization, and centralized identity management.
 - Identified identity and access management capabilities that will be explored in future security-focused labs.
-
+![Azure Entra ID](../
 ## 3. Azure Resource Management Overview
 
 - Accessed the **Resource Groups** management interface through the Azure Portal.
@@ -42,7 +43,7 @@ The purpose of this initial configuration is to develop familiarity with Azure's
 - Examined available resource management options, including resource group creation, filtering, and administrative controls.
 - Established an understanding of how resource groups support centralized management of Azure resources.
 - Prepared the environment for the creation and configuration of resource groups in the next phase of the project.
-
+![Azure Resource Group](../
 ## Key Takeaways
 
 - Gained practical experience navigating the Microsoft Azure Portal and locating essential cloud administration services.

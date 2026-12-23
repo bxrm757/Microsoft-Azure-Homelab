@@ -68,7 +68,7 @@ The purpose of this exercise is to develop practical experience with Azure resou
 - Examined available event information, including operation names, timestamps, execution status, and initiating identity.
 - Verified that Azure recorded the administrative changes performed during the configuration process.
 - Developed familiarity with Azure Activity Logs and their role in supporting cloud security monitoring, auditing, and administrative accountability.
-![Resource Group Log Analysis](../
+![Resource Group Log Analysis](../Screenshots/02-Azure-Resource-Group-Activity-Log.png)
 ## Key Takeaways
 
 - Gained hands-on experience creating and configuring an Azure Resource Group within an active cloud subscription.

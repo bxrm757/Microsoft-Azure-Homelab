@@ -41,7 +41,7 @@ The purpose of this exercise is to develop an understanding of cloud financial g
 - Established a $10 monthly spending target to support responsible resource consumption.
 - Configured the budget to reset monthly throughout its designated monitoring period.
 - Reviewed the configuration before proceeding to the alert settings.
-![Budget Configuration](../
+![Budget Configuration](../Screenshots/03-Azure-Budget-Configuration.png)
 ## 2. Azure Budget Alert Configuration
 
 - Navigated to the **Set Alerts** section of the Azure budget configuration interface.

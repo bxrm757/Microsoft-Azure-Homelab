@@ -163,7 +163,7 @@ This section examines administrative permissions and the principle of least priv
 | Reports Reader | Read-only access to reporting information |
 
 The test account should remain without elevated administrative privileges unless a future exercise specifically requires them.
-![Admin Roles & Interface](../
+![Admin Roles & Interface](../Screenshots/04-Azure-Admin-Roles.png)
 ## 8. Azure Role-Based Access Control Exploration
 This section examines Azure RBAC and its role in controlling access to cloud infrastructure.
 

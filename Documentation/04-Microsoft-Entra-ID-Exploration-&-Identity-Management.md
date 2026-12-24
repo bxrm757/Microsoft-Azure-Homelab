@@ -185,7 +185,7 @@ Unlike Microsoft Entra administrative roles, which govern directory-related perm
 | Owner | Full resource management and access assignment |
 | Contributor | Resource management without Azure RBAC role assignment privileges |
 | Reader | Read-only access to Azure resources |
-![Azure IAM Features](../
+![Azure IAM Features](../Screenshots/04-Azure-IAM-Interface.png)
 ## 9. Microsoft Entra Authentication Log Analysis
 
 **Documentation Status:** Successful test authentication reported; sign-in log verification pending.

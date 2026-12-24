@@ -82,7 +82,7 @@ The saved budget displayed the following information:
 | Budget Status | Successfully Created |
 
 The saved budget overview displayed the 75% alert amount as $8, while the original configuration displayed $7.50. The percentage remained configured at 75%.
-![Budget Overview](../
+![Budget Overview](../Screenshots/03-Azure-Budget-Overview.png)
 ## 4. Azure Cost Alert Monitoring
 
 - Navigated to **Subscriptions → Cost Management → Cost Alerts**.

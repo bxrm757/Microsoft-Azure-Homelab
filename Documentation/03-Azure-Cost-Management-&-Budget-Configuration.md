@@ -58,7 +58,7 @@ The purpose of this exercise is to develop an understanding of cloud financial g
 - Configured an email recipient to receive automated budget notifications.
 - Reviewed the alert settings to ensure that each threshold corresponded to the intended percentage of the monthly budget.
 - Established a notification structure to support proactive monitoring of Azure spending.
-![Budget Alerts Configuration](../
+![Budget Alerts Configuration](../Screenshots/03-Azure-Budget-Alerts.png)
 ## 3. Azure Budget Verification
 
 - Completed the budget configuration and accessed the saved budget through **Cost Management → Budgets**.

@@ -99,7 +99,7 @@ The following audit events were observed:
 | Change user password | Success | User password modification |
 | Change password (self-service) | Success | User-initiated password change |
 | Update PasswordProfile | Success | Password-related account update |
-![Audity Logs & Password Reset](../
+![Audit Logs & Password Reset](../Screenshots/04-Azure-Audit-Logs.png)
 ## 5. Microsoft Entra Security Group Configuration
 
 **Documentation Status:** Pending configuration verification.

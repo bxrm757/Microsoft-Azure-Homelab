@@ -51,7 +51,7 @@ Additionally, this lab incorporates authentication troubleshooting and audit log
 - Reviewed the account configuration before completing user provisioning.
 - Created the test identity to support authentication, security group management, and administrative monitoring exercises.
 - Avoided assigning unnecessary administrative privileges to the test account.
-![User Creation Configuration](../
+![User Creation Configuration](../Screenshots/04-Azure-User-Configuration.png)
 ## 3. User Account Verification
 
 - Navigated to the **All users** management interface following account creation.

@@ -207,7 +207,7 @@ This section focuses on examining authentication events recorded by Microsoft En
 Microsoft Entra sign-in logs provide visibility into authentication activity and can help security analysts investigate suspicious account access.
 
 This monitoring capability complements previous Windows authentication analysis exercises performed using Splunk.
-![Entra ID Sign In Logs](../
+![Entra ID Sign In Logs](../Screenshots/04-Azure-Sign-In-Logs.png)
 ## 10. Microsoft Entra Directory Audit Log Analysis
 
 - Accessed the Microsoft Entra ID audit log management interface.

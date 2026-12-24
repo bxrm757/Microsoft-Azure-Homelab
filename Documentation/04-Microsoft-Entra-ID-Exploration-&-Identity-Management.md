@@ -123,7 +123,7 @@ This section focuses on creating a security group to organize cloud identities a
 - Configure assigned membership to support manual user administration.
 - Review group properties and available administrative settings.
 - Verify successful group creation.
-![Security Group Configuration](../
+![Security Group Configuration](../Screenshots/04-Azure-New-Group-Configuration.png)
 ## 6. Security Group Membership Management
 
 **Documentation Status:** Pending verification.

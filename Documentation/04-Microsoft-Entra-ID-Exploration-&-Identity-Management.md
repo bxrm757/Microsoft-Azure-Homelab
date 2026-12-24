@@ -59,7 +59,7 @@ Additionally, this lab incorporates authentication troubleshooting and audit log
 - Accessed the account overview to examine its configuration.
 - Reviewed available user management properties, including account status, identity information, group membership, and assigned roles.
 - Confirmed that the test account was available for subsequent identity management and authentication exercises.
-![Newly Created Account](../
+![Newly Created Account](../Screenshots/04-Azure-User-Overview.png)
 ## 4. User Password Reset & Authentication Verification
 
 During the initial user provisioning process, the test account's generated password was not available for retrieval.

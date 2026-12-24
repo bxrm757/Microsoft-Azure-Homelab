@@ -138,7 +138,7 @@ This section demonstrates how user accounts can be organized through security gr
 - Review the updated membership list.
 - Verify that the test account appears as an assigned group member.
 - Examine how group membership supports centralized identity administration.
-![Security Group Membership Interface](../
+![Security Group Membership Interface](../Screenshots/04-Azure-User-Group-Membership.png)
 ## 7. Microsoft Entra Administrative Roles & Permissions
 
 **Documentation Status:** Pending verification.

@@ -93,7 +93,7 @@ The saved budget overview displayed the 75% alert amount as $8, while the origin
 - Examined how Azure Cost Alerts can support cloud administrators in identifying spending thresholds and monitoring resource consumption.
 
 The absence of triggered alerts was consistent with the budget overview displaying $0.00 in evaluated spending.
-![Budget Cost Alerts](../
+![Budget Cost Alerts](../Screenshots/03-Azure-Cost-Alerts.png)
 ## Key Takeaways
 
 - Gained hands-on experience configuring subscription-level budgets using Microsoft Azure Cost Management.

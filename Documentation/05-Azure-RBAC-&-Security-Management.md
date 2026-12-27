@@ -95,17 +95,8 @@ The Reader role was used to demonstrate how users can receive permission to view
 The role assignment was configured at the resource group scope to limit the user's access to the designated lab environment.
 
 This approach demonstrates the importance of restricting permissions to the resources necessary for a user's responsibilities.
-
-### Screenshots
-
-**Figure 7: Microsoft Entra ID Test User**
-
 ![Test User](../Screenshots/05-Screenshots/05-Azure-Test-User.png)
-
-**Figure 8: User Reader Role Assignment**
-
-[Insert Screenshot: User Role Assignment]
-
+![Test User Reader Role Assignment](../Screenshots/05-Screenshots/05-Azure-Test-User-Role-Assignment-Configuration.png)
 ### Security Group Role Assignment
 
 The lab also examined assigning Azure RBAC permissions to a Microsoft Entra ID security group.

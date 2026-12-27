@@ -85,13 +85,7 @@ The Contributor role supports operational responsibilities involving resource de
 The Owner role provides extensive administrative capabilities and introduces additional security considerations due to its ability to manage access permissions.
 
 Understanding these distinctions is essential for preventing excessive permissions and reducing the potential impact of compromised accounts.
-
-### Screenshots
-
-**Figure 4: Reader Role Permissions**
-
-[Insert Screenshot: Reader Role]
-
+![Read Only Assignment](../Screenshots/05-Screenshots/05-Azure-Reader-Details.png)
 **Figure 5: Contributor Role Permissions**
 
 [Insert Screenshot: Contributor Role]

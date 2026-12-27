@@ -47,17 +47,7 @@ These scopes include:
 
 The relationship between role assignments and resource scopes was examined to understand how permissions can be inherited throughout Azure's resource hierarchy.
 ![Azure Role Overview](../Screenshots/05-Screenshots/05-Azure-Current-Role-Assignment.png)
-
-**Figure 2: Existing Azure Role Assignments**
-
-[Insert Screenshot: Role Assignments]
-
-**Figure 3: Resource Group Access Control**
-
-[Insert Screenshot: Resource Group IAM]
-
----
-
+![Resource Group Membership](../Screenshots/05-Screenshots/05-Azure-Group-Membership-Details.png)
 ## Part 5.2: Azure Built-in Role Analysis
 
 ### Overview

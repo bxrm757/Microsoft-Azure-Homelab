@@ -96,7 +96,7 @@ The role assignment was configured at the resource group scope to limit the user
 
 This approach demonstrates the importance of restricting permissions to the resources necessary for a user's responsibilities.
 ![Test User](../Screenshots/05-Screenshots/05-Azure-Test-User.png)
-![Test User Reader Role Assignment](../Screenshots/05-Screenshots/05-Azure-Test-User-Role-Assignment-Configuration.png)
+![Test User Read Only Role Assignment](../Screenshots/05-Screenshots/05-Azure-Test-User-Role-Assignment-Configuration.png)
 ### Security Group Role Assignment
 
 The lab also examined assigning Azure RBAC permissions to a Microsoft Entra ID security group.
@@ -104,17 +104,7 @@ The lab also examined assigning Azure RBAC permissions to a Microsoft Entra ID s
 Group-based access management allows administrators to assign permissions to multiple users through a centralized security group rather than configuring individual role assignments for each account.
 
 The Reader role was selected to demonstrate a restrictive permission configuration suitable for users who require resource visibility without modification capabilities.
-
-### Screenshots
-
-**Figure 9: Microsoft Entra ID Security Group**
-
-[Insert Screenshot: Security Group]
-
-**Figure 10: Security Group Reader Assignment**
-
-[Insert Screenshot: Group Role Assignment]
-
+![Resource Group Read Only Role Assignment](../Screenshots/05-Screenshots/05-Azure-Resource-Group-Role-Assingment-Configuration.png)
 ### Security Significance
 
 This exercise demonstrated several important IAM concepts:

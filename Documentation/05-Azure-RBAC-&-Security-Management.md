@@ -100,7 +100,7 @@ This approach demonstrates the importance of restricting permissions to the reso
 
 **Figure 7: Microsoft Entra ID Test User**
 
-[Insert Screenshot: Test User]
+![Test User](../Screenshots/05-Screenshots/05-Azure-Test-User.png)
 
 **Figure 8: User Reader Role Assignment**
 

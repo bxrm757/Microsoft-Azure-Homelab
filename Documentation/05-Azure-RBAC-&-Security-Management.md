@@ -157,15 +157,7 @@ The following practices were identified as important for maintaining secure Azur
 4. Regularly review privileged role assignments.
 5. Limit unnecessary Owner permissions.
 6. Remove access when it is no longer required.
-
-### Screenshot
-
-**Figure 11: Least Privilege Role Assignment Review**
-
-[Insert Screenshot: Reader Role Assignment or Security Review]
-
----
-
+![Successful Role Assignment](../Screenshots/05-Screenshots/05-Azure-Successful-Role-Assignments.png)
 ## Part 5.5: Access Verification & Security Documentation
 
 ### Overview

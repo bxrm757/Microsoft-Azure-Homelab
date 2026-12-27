@@ -179,21 +179,7 @@ The verification process focused on identifying:
 - Potentially excessive administrative access.
 
 The Check access feature was examined as a method of determining the roles assigned to individual identities within a selected Azure resource scope.
-
-### Screenshots
-
-**Figure 12: User Access Verification**
-
-[Insert Screenshot: User Check Access]
-
-**Figure 13: Security Group Access Verification**
-
-[Insert Screenshot: Group Check Access]
-
-**Figure 14: Final Role Assignment Configuration**
-
-[Insert Screenshot: Final IAM Role Assignments]
-
+![Test User Restricted Access](../Screenshots/05-Screenshots/05-Azure-Test-User-Restricted-Access.png)
 ### Security Findings
 
 The lab reinforced the importance of validating role assignments rather than assuming that permissions are configured correctly.

@@ -76,16 +76,8 @@ The Owner role provides extensive administrative capabilities and introduces add
 
 Understanding these distinctions is essential for preventing excessive permissions and reducing the potential impact of compromised accounts.
 ![Read Only Assignment](../Screenshots/05-Screenshots/05-Azure-Reader-Details.png)
-**Figure 5: Contributor Role Permissions**
-
-[Insert Screenshot: Contributor Role]
-
-**Figure 6: Owner Role Permissions**
-
-[Insert Screenshot: Owner Role]
-
----
-
+![Contributor Only Assignment](../Screenshots/05-Screenshots/05-Azure-Contributor-Details.png)
+![Owner Only Assignment](../
 ## Part 5.3: User & Group Role Assignments
 
 ### Overview
